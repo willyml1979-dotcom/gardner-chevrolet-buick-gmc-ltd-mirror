@@ -1,7 +1,7 @@
 {
   "dealership": "Gardner Chevrolet Buick Gmc Ltd",
-  "generated_at": "2026-12-09T17:48:14",
-  "vehicle_count": 251,
+  "generated_at": "2026-12-10T12:12:14",
+  "vehicle_count": 245,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -24,27 +24,9 @@
       "condition": "used"
     },
     {
-      "name": "2007GMCSierra 2500HD",
-      "vin": "1GTHK23D47F166391",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/91406398c780.html",
-      "condition": "used"
-    },
-    {
       "name": "2007NissanFrontier",
       "vin": "1N6AD07WX7C410281",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/d906eed405f5.html",
-      "condition": "used"
-    },
-    {
-      "name": "2008CadillacCTS3.6L w/1SB 4dr All-Wheel Drive Sedan",
-      "vin": "1G6DS57V580172551",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/14c7351955ab.html",
-      "condition": "used"
-    },
-    {
-      "name": "2009GMCSierra 1500",
-      "vin": "3GTEK13319G202348",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/596f854a1533.html",
       "condition": "used"
     },
     {
@@ -66,27 +48,15 @@
       "condition": "used"
     },
     {
-      "name": "2011BuickEnclaveCXL All-Wheel Drive Sport Utility",
-      "vin": "5GAKVCED7BJ153206",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/b4f5cab59100.html",
-      "condition": "used"
-    },
-    {
       "name": "2011JeepCompassSport/North 4dr 4x4",
       "vin": "1J4NF4FB5BD140152",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/3e9ae46483f2.html",
       "condition": "used"
     },
     {
-      "name": "2012DodgeJourneyR/T 4dr All-Wheel Drive",
-      "vin": "3C4PDDFG2CT188719",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/1e37872e85a9.html",
-      "condition": "used"
-    },
-    {
-      "name": "2012GMCAcadiaSLE All-Wheel Drive",
-      "vin": "1GKKVPED7CJ206661",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/c961fe07cb74.html",
+      "name": "2012ChevroletExpress 2500Standard Rear-Wheel Drive Cargo Van",
+      "vin": "1GCWGFCG4C1119900",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/eb05b16f8586.html",
       "condition": "used"
     },
     {
@@ -99,18 +69,6 @@
       "name": "2012InfinitiQX568 Passenger 4dr All-Wheel Drive",
       "vin": "JN8AZ2NE3C9016823",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/1c967715c635.html",
-      "condition": "used"
-    },
-    {
-      "name": "2013ChevroletSpark2LT Manual 4dr Hatchback",
-      "vin": "KL8CE6S93DC508277",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/e65d350bd615.html",
-      "condition": "used"
-    },
-    {
-      "name": "2013ChevroletTahoeLT 4x4",
-      "vin": "1GNSKBE06DR317751",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/8cc8aa3cff57.html",
       "condition": "used"
     },
     {
@@ -192,12 +150,6 @@
       "condition": "used"
     },
     {
-      "name": "2015FordEscapeS 4dr Front-Wheel Drive",
-      "vin": "1FMCU0F7XFUC30468",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/44a2652e67dc.html",
-      "condition": "used"
-    },
-    {
       "name": "2015GMCSierra 3500HDSLE 4x4 Crew Cab 6.6 ft. box SRW",
       "vin": "1GT422C85FF107382",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/a68d60460db9.html",
@@ -213,12 +165,6 @@
       "name": "2015GMCSierra 3500HDSLT 4x4 Crew Cab 6.6 ft. box SRW",
       "vin": "1GT423E84FF548228",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/56d0ae8bc75f.html",
-      "condition": "used"
-    },
-    {
-      "name": "2015NissanPathfinderS 4dr 4x4",
-      "vin": "5N1AR2MMXFC609473",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/0aa6e6ae8225.html",
       "condition": "used"
     },
     {
@@ -258,21 +204,33 @@
       "condition": "used"
     },
     {
+      "name": "2016JeepPatriotSport/North 4dr 4x4",
+      "vin": "1C4NJRAB7GD510615",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/60cb424e2ba1.html",
+      "condition": "used"
+    },
+    {
+      "name": "2016NissanRogueS (CVT) 4dr All-Wheel Drive",
+      "vin": "5N1AT2MV1GC793455",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/35e3131e6b16.html",
+      "condition": "used"
+    },
+    {
       "name": "2017BuickEnvisionPreferred All-Wheel Drive",
       "vin": "LRBFXCSA8HD242471",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/d4dfa27c491e.html",
       "condition": "used"
     },
     {
-      "name": "2017ChevroletImpala1LT LT  4dr Sedan",
-      "vin": "2G1105SA4H9173232",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/755d0a420b47.html",
+      "name": "2017ChevroletEquinoxLS All-Wheel Drive",
+      "vin": "2GNFLEEKXH6182955",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/42e5982f0035.html",
       "condition": "used"
     },
     {
-      "name": "2017FordF-150",
-      "vin": "1FTEW1EG3HFA29145",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/78eeae4d9cdf.html",
+      "name": "2017ChevroletImpala1LT LT  4dr Sedan",
+      "vin": "2G1105SA4H9173232",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/755d0a420b47.html",
       "condition": "used"
     },
     {
@@ -318,12 +276,6 @@
       "condition": "used"
     },
     {
-      "name": "2017GMCSierra 3500HDSLE 4x4 Crew Cab 8 ft. box SRW",
-      "vin": "1GT42WCY2HF111996",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/38f7271887e3.html",
-      "condition": "used"
-    },
-    {
       "name": "2017GMCSierra 3500HDSLT 4x4 Crew Cab 8 ft. box SRW",
       "vin": "1GT42XEY9HF200662",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/155b43e47155.html",
@@ -351,12 +303,6 @@
       "name": "2018ChevroletExpress Cutaway 45004500 Van Chassis DRW",
       "vin": "1HA6GUCGXJN002263",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/5921e6d4cd55.html",
-      "condition": "used"
-    },
-    {
-      "name": "2018ChevroletMalibuLT 4dr Sedan",
-      "vin": "1G1ZD5ST4JF116499",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/a3bfb61f35d6.html",
       "condition": "used"
     },
     {
@@ -420,9 +366,9 @@
       "condition": "used"
     },
     {
-      "name": "2019GMCSierra 1500AT4 4x4 Crew Cab 6.6 ft. box",
-      "vin": "1GTP9EED7KZ272959",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/a94a5755af01.html",
+      "name": "2019GMCSierra 2500HD4x4 Crew Cab 8 ft. box",
+      "vin": "1GT12NEG4KF189494",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/58243b5a8480.html",
       "condition": "used"
     },
     {
@@ -498,12 +444,6 @@
       "condition": "used"
     },
     {
-      "name": "2020ChevroletMalibu1LS LS w/ 4dr Sedan",
-      "vin": "1G1ZB5ST8LF083418",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/4e64ea399081.html",
-      "condition": "used"
-    },
-    {
       "name": "2020ChevroletSilverado 1500High Country 4x4 Crew Cab 5.75 ft. box",
       "vin": "1GCUYHET8LZ366607",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/2c54cadbf1f4.html",
@@ -555,6 +495,12 @@
       "name": "2020GMCTerrainSLE All-Wheel Drive",
       "vin": "3GKALTEV4LL343892",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/b49550db89c2.html",
+      "condition": "used"
+    },
+    {
+      "name": "2020GMCTerrainSLE All-Wheel Drive",
+      "vin": "3GKALTEX2LL252010",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/7b48dd42e7e1.html",
       "condition": "used"
     },
     {
@@ -684,6 +630,12 @@
       "condition": "used"
     },
     {
+      "name": "2022ChevroletSilverado 3500HDLT 4x4 Crew Cab 6.75 ft. box SRW",
+      "vin": "1GC4YTEY3NF343223",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/1bcc06f83848.html",
+      "condition": "used"
+    },
+    {
       "name": "2022ChevroletTrailBlazerLT Front-Wheel Drive",
       "vin": "KL79MPSL8NB068809",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/57f34b75311d.html",
@@ -702,6 +654,18 @@
       "condition": "used"
     },
     {
+      "name": "2022FordF-550 ChassisXL 4x4 SD Super Cab DRW",
+      "vin": "1FD0X5HT2NEC03212",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/be99714179fd.html",
+      "condition": "used"
+    },
+    {
+      "name": "2022GMCCanyonAT4 w/Cloth 4x4 Crew Cab 5 ft. box",
+      "vin": "1GTG6FEN9N1142305",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/5f7ab108ff4b.html",
+      "condition": "used"
+    },
+    {
       "name": "2022GMCSierra 1500Denali 4x4 Crew Cab 6.6 ft. box",
       "vin": "3GTUUGED8NG671803",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/c55aca43f82f.html",
@@ -714,12 +678,6 @@
       "condition": "used"
     },
     {
-      "name": "2022GMCSierra 1500SLT 4x4 Crew Cab 5.75 ft. box",
-      "vin": "3GTUUDED3NG630736",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/72628938d618.html",
-      "condition": "used"
-    },
-    {
       "name": "2022GMCSierra 3500HDSLE 4x4 Crew Cab 8 ft. box SRW",
       "vin": "1GT49TE72NF176454",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/9f0fad96a05d.html",
@@ -729,6 +687,12 @@
       "name": "2022GMCYukonDenali 4x4",
       "vin": "1GKS2DKLXNR263542",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/3fdbff15a88f.html",
+      "condition": "used"
+    },
+    {
+      "name": "2022JeepWrangler 4xe (PHEV)Rubicon 4dr 4x4",
+      "vin": "1C4JJXR61NW169708",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/2791bc09b8e8.html",
       "condition": "used"
     },
     {
@@ -798,12 +762,6 @@
       "condition": "used"
     },
     {
-      "name": "2023GMCSierra 1500SLE",
-      "vin": "3GTPUBEKXPG122377",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/ca08ea49b74b.html",
-      "condition": "used"
-    },
-    {
       "name": "2023GMCSierra 3500HDSLE 4x4 Crew Cab 8 ft. box SRW",
       "vin": "1GT49TEY9PF215486",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/665ce6ac7e2d.html",
@@ -822,15 +780,15 @@
       "condition": "used"
     },
     {
-      "name": "2023MazdaCX-5GX 4dr i-ACTIV All-Wheel Drive Sport Utility",
-      "vin": "JM3KFBBM8P0224699",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/24c8de49625f.html",
+      "name": "2023Toyota4Runner4dr 4x4",
+      "vin": "JTEKU5JR2P6146135",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/5aa73c22b60e.html",
       "condition": "used"
     },
     {
-      "name": "2024ChevroletSilverado 1500LT 4x4 Crew Cab 5.75 ft. box",
-      "vin": "1GCUDDED0RZ206498",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/eabab47c4abd.html",
+      "name": "2024BuickEncore GXPreferred 4dr All-Wheel Drive",
+      "vin": "KL4AMCSL3RB010504",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/9e13c4132f1e.html",
       "condition": "used"
     },
     {
@@ -843,6 +801,12 @@
       "name": "2024ChevroletSilverado 3500HDLTZ 4x4 Crew Cab 6.75 ft. box SRW",
       "vin": "2GC4YUEY3R1142389",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/e8b52b361e31.html",
+      "condition": "used"
+    },
+    {
+      "name": "2024ChevroletSilverado 3500HDLTZ 4x4 Crew Cab 6.75 ft. box SRW",
+      "vin": "1GC4YUEYXRF102528",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/ea69bcc5587f.html",
       "condition": "used"
     },
     {
@@ -876,6 +840,12 @@
       "condition": "used"
     },
     {
+      "name": "2024GMCSierra 2500HDSLT 4x4 Crew Cab 6.75 ft. box",
+      "vin": "1GT49NEY7RF185483",
+      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/fdb9bbfd042c.html",
+      "condition": "used"
+    },
+    {
       "name": "2024GMCSierra 3500HDDenali Ultimate 4x4 Crew Cab 6.75 ft. box SRW",
       "vin": "1GT49YEY4RF403686",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/75ca1572a44b.html",
@@ -903,12 +873,6 @@
       "name": "2025GMCCanyonElevation 4x4 Crew Cab 5 ft. box",
       "vin": "1GTP2BEK4S1229776",
       "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/9f812f5a2796.html",
-      "condition": "used"
-    },
-    {
-      "name": "2025GMCSierra 3500HDDenali 4x4 Crew Cab 6.75 ft. box SRW",
-      "vin": "1GT4UWEY8SF106414",
-      "url": "https://willyml1979-dotcom.github.io/gardner-chevrolet-buick-gmc-ltd-mirror/used/4441f1352fba.html",
       "condition": "used"
     },
     {
